@@ -1,0 +1,9 @@
+sudo apt update
+
+sudo apt install -y python3-shodan
+
+shodan init YOUR_API_KEY
+
+shodan count vuln:CVE-2021-26855
+
+shodan search --limit 20 --fields ip_str,port,org country:IN product:OpenSSH
